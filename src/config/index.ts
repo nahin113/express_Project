@@ -7,7 +7,8 @@ dotenv.config({
 const config = {
   port: process.env.PORT,
   connection_string: process.env.DATABASE_URL,
-  auth_key: process.env.AUTH_KEY,
+  auth_access_key: process.env.AUTH_ACCESS_KEY,
+  auth_refresh_key: process.env.AUTH_REFRESH_KEY,
 };
 
 export default config;
